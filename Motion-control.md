@@ -1,1 +1,1 @@
-The maximum bandwidth one can drive a second order system (e.g., an oscillator) is below it is first resonance frequency. Local speed feedback can be used to control the damping of resonance. 
+The maximum bandwidth one can drive a second order system (e.g., an oscillator) is below its first resonance frequency. Local speed feedback can be used to control the damping of resonance. 
