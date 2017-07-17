@@ -2,4 +2,6 @@
 
 [[Optics Relay]]
 
-[[Instrumentation]]
+[[Observation]]
+
+[[Detector]]
