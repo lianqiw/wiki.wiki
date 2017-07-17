@@ -10,8 +10,8 @@ Background type
 2. Thermal emission (>2.4 micron)
 
 Example background level (mag/arcsec^2)
-J. 15.7
-H. 13.6
-K. 13.0
-L. 3.4
-M. 0.5
+* J. 15.7
+* H. 13.6
+* K. 13.0
+* L. 3.4
+* M. 0.5
