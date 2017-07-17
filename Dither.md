@@ -12,4 +12,4 @@
 
 ## Chopping
 
-Like fast nodding. Used in Mid IR to quickly switch between object and sky. (Fast M2 is often used.)
+Like fast nodding. Used in Mid IR to quickly place object at two different locations of the detector to remove background. (Fast M2 is often used.)
